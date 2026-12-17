@@ -1,0 +1,951 @@
+# Copyright (C) 2026 Martin Valchev
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Integrate nekorekten.com for WooCommerce 2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/integrate-nekorekten-wc\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-17T09:08:06+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: integrate-nekorekten-wc\n"
+
+#. Plugin Name of the plugin
+#: integrate-nekorekten-wc.php
+#: admin/admin-ui-setup.php:344
+#: admin/admin-ui-setup.php:505
+msgid "Integrate nekorekten.com for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: integrate-nekorekten-wc.php
+msgid "https://wordpress.org/plugins/integrate-nekorekten-wc/"
+msgstr ""
+
+#. Description of the plugin
+#: integrate-nekorekten-wc.php
+msgid "Integrate nekorekten.com for WooCommerce is a plugin that helps to check your customers - whether there are negative reviews about them in the nekorekten.com system, as well as you can report incorrect customers. Everything is done to facilitate the check in the order, also there is an option to receive directly in the email about a new order, if there are negative reviews."
+msgstr ""
+
+#. Author of the plugin
+#: integrate-nekorekten-wc.php
+msgid "Martin Valchev"
+msgstr ""
+
+#. Author URI of the plugin
+#: integrate-nekorekten-wc.php
+msgid "https://linktr.ee/martinvalchev"
+msgstr ""
+
+#: admin/admin-ui-setup.php:98
+msgid "This field is required"
+msgstr ""
+
+#: admin/admin-ui-setup.php:99
+msgid "Oops.."
+msgstr ""
+
+#: admin/admin-ui-setup.php:100
+#: functions/do.php:784
+msgid "Must contain a valid Facebook URL"
+msgstr ""
+
+#: admin/admin-ui-setup.php:101
+msgid "Must contain a valid url (https:// or http://)"
+msgstr ""
+
+#: admin/admin-ui-setup.php:102
+msgid "Please enter a valid phone number"
+msgstr ""
+
+#: admin/admin-ui-setup.php:103
+#: functions/do.php:790
+msgid "Enter at least a phone, email, website or Facebook URL."
+msgstr ""
+
+#: admin/admin-ui-setup.php:104
+msgid "Copied!"
+msgstr ""
+
+#: admin/admin-ui-setup.php:105
+msgid "Could not copy, please select and copy the address manually."
+msgstr ""
+
+#: admin/admin-ui-setup.php:106
+msgid "Sending…"
+msgstr ""
+
+#: admin/admin-ui-setup.php:107
+msgid "Testing…"
+msgstr ""
+
+#: admin/admin-ui-setup.php:108
+msgid "The request failed. Please check your connection and try again."
+msgstr ""
+
+#: admin/admin-ui-setup.php:109
+#: admin/admin-ui-setup.php:234
+msgid "Show"
+msgstr ""
+
+#: admin/admin-ui-setup.php:110
+msgid "Hide"
+msgstr ""
+
+#: admin/admin-ui-setup.php:111
+msgid "Saving…"
+msgstr ""
+
+#: admin/admin-ui-setup.php:112
+msgid "Delete this report from nekorekten.com? This cannot be undone."
+msgstr ""
+
+#: admin/admin-ui-setup.php:113
+#: admin/reports-page.php:529
+#: functions/do.php:267
+msgid "Delete"
+msgstr ""
+
+#: admin/admin-ui-setup.php:114
+#: functions/do.php:300
+#: functions/do.php:625
+msgid "Cancel"
+msgstr ""
+
+#: admin/admin-ui-setup.php:115
+msgid "Remove photo"
+msgstr ""
+
+#: admin/admin-ui-setup.php:116
+msgid "Report photos"
+msgstr ""
+
+#: admin/admin-ui-setup.php:117
+#: functions/do.php:288
+#: functions/do.php:544
+msgid "Close"
+msgstr ""
+
+#: admin/admin-ui-setup.php:118
+msgid "Previous photo"
+msgstr ""
+
+#: admin/admin-ui-setup.php:119
+msgid "Next photo"
+msgstr ""
+
+#. translators: 1: photo number, 2: number of photos
+#: admin/admin-ui-setup.php:121
+#: functions/do.php:376
+#, php-format
+msgid "Photo %1$d of %2$d"
+msgstr ""
+
+#. translators: %d: number of images
+#: admin/admin-ui-setup.php:123
+#, php-format
+msgid "You can attach up to %d images."
+msgstr ""
+
+#. translators: %s: file name
+#: admin/admin-ui-setup.php:125
+#, php-format
+msgid "%s is too large."
+msgstr ""
+
+#. translators: %s: file name
+#: admin/admin-ui-setup.php:127
+#: functions/api.php:518
+#, php-format
+msgid "%s is not a JPG, PNG or WebP image."
+msgstr ""
+
+#: admin/admin-ui-setup.php:145
+msgid "Nonce verification failed."
+msgstr ""
+
+#: admin/admin-ui-setup.php:149
+msgid "You are not allowed to change these settings."
+msgstr ""
+
+#: admin/admin-ui-setup.php:170
+msgid "Integrate nekorekten.com"
+msgstr ""
+
+#: admin/admin-ui-setup.php:187
+msgid "Integrate nekorekten.com for WooCommerce Settings"
+msgstr ""
+
+#: admin/admin-ui-setup.php:189
+msgid "Checks the billing email and phone of every new order against the reports on nekorekten.com, shows the results on the order screen and lets you report incorrect customers."
+msgstr ""
+
+#: admin/admin-ui-setup.php:191
+msgid "See checked orders and reports"
+msgstr ""
+
+#: admin/admin-ui-setup.php:199
+msgid "Almost there: add your API key."
+msgstr ""
+
+#. translators: %s: link to the API keys page on nekorekten.com
+#: admin/admin-ui-setup.php:204
+#, php-format
+msgid "Create an API key in your %s."
+msgstr ""
+
+#: admin/admin-ui-setup.php:205
+msgid "nekorekten.com profile"
+msgstr ""
+
+#: admin/admin-ui-setup.php:208
+msgid "Allow this server's IP address for the key (shown below)."
+msgstr ""
+
+#: admin/admin-ui-setup.php:209
+msgid "Paste the key below, test the connection and save."
+msgstr ""
+
+#: admin/admin-ui-setup.php:218
+msgid "Turn on nekorekten.com"
+msgstr ""
+
+#: admin/admin-ui-setup.php:223
+msgid "Check customers on nekorekten.com"
+msgstr ""
+
+#: admin/admin-ui-setup.php:225
+msgid "When off, no requests are sent to nekorekten.com and nothing is shown in orders or emails."
+msgstr ""
+
+#: admin/admin-ui-setup.php:230
+msgid "API Key"
+msgstr ""
+
+#: admin/admin-ui-setup.php:235
+msgid "Test connection"
+msgstr ""
+
+#. translators: 1: link to the API keys page, 2: link to the API documentation
+#: admin/admin-ui-setup.php:242
+#, php-format
+msgid "Create or manage your key at %1$s. See the %2$s for limits."
+msgstr ""
+
+#: admin/admin-ui-setup.php:244
+msgid "API documentation"
+msgstr ""
+
+#: admin/admin-ui-setup.php:251
+msgid "Server IPv4 Address:"
+msgstr ""
+
+#: admin/admin-ui-setup.php:255
+msgid "Copy"
+msgstr ""
+
+#: admin/admin-ui-setup.php:257
+msgid "( use for API key configuration at nekorekten.com )"
+msgstr ""
+
+#: admin/admin-ui-setup.php:261
+msgid "This looks like a local or private address. nekorekten.com sees your public IP address, so use that one for the API key. You can check your public ip address"
+msgstr ""
+
+#: admin/admin-ui-setup.php:262
+msgid "here"
+msgstr ""
+
+#: admin/admin-ui-setup.php:265
+msgid "If the connection test says the IP address is not allowed, your host may send requests from a different address. Ask your host for the outgoing IP address."
+msgstr ""
+
+#: admin/admin-ui-setup.php:272
+msgid "Orders list"
+msgstr ""
+
+#: admin/admin-ui-setup.php:276
+msgid "Show the \"Correct Customer Status\" column"
+msgstr ""
+
+#: admin/admin-ui-setup.php:278
+msgid "A thumbs up or down next to each order. Orders placed before the plugin was set up show a dash until you open them."
+msgstr ""
+
+#: admin/admin-ui-setup.php:283
+msgid "New order email"
+msgstr ""
+
+#: admin/admin-ui-setup.php:287
+msgid "Show if there are incorrect alerts in the email for a new admin order"
+msgstr ""
+
+#: admin/admin-ui-setup.php:289
+msgid "The reports are added to the \"New order\" email sent to the shop, only when some are found. Customers never see them."
+msgstr ""
+
+#: admin/admin-ui-setup.php:294
+msgid "Hold risky orders"
+msgstr ""
+
+#: admin/admin-ui-setup.php:297
+msgid "Off"
+msgstr ""
+
+#: admin/admin-ui-setup.php:298
+msgid "Cash on delivery orders only"
+msgstr ""
+
+#: admin/admin-ui-setup.php:299
+msgid "All orders"
+msgstr ""
+
+#: admin/admin-ui-setup.php:301
+msgid "When the customer has reports, a \"Processing\" order is changed to \"On hold\" with a note, so it is not shipped by mistake. It happens once per order: if you change the status back, it stays."
+msgstr ""
+
+#: admin/admin-ui-setup.php:322
+msgid "Rate the plugin"
+msgstr ""
+
+#: admin/admin-ui-setup.php:327
+#: admin/basic-setup.php:49
+msgid "Donate"
+msgstr ""
+
+#: admin/admin-ui-setup.php:332
+msgid "Get support"
+msgstr ""
+
+#: admin/admin-ui-setup.php:337
+msgid "Translate the plugin"
+msgstr ""
+
+#. translators: %s: plugin version
+#: admin/admin-ui-setup.php:348
+#, php-format
+msgid "Version %s"
+msgstr ""
+
+#: admin/admin-ui-setup.php:352
+msgid "Do you like the plugin? A rating or a donation helps keep it free and up to date. Thank you!"
+msgstr ""
+
+#: admin/admin-ui-setup.php:379
+#: admin/reports-page.php:198
+#: functions/do.php:644
+#: functions/do.php:758
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: admin/admin-ui-setup.php:387
+msgid "Enter an API key first."
+msgstr ""
+
+#. translators: %s: error message
+#: admin/admin-ui-setup.php:397
+#: functions/api.php:228
+#: functions/api.php:439
+#, php-format
+msgid "Could not connect to nekorekten.com: %s"
+msgstr ""
+
+#. translators: %s: plan name
+#: admin/admin-ui-setup.php:413
+#, php-format
+msgid "Plan: %s"
+msgstr ""
+
+#. translators: 1: used searches, 2: search limit
+#: admin/admin-ui-setup.php:418
+#, php-format
+msgid "Searches today: %1$d of %2$d (each order uses up to 2)"
+msgstr ""
+
+#. translators: 1: used searches, 2: search limit
+#: admin/admin-ui-setup.php:420
+#, php-format
+msgid "Searches used: %1$d of %2$d (each order uses up to 2)"
+msgstr ""
+
+#. translators: %d: requests per minute
+#: admin/admin-ui-setup.php:427
+#, php-format
+msgid "Requests per minute: %d"
+msgstr ""
+
+#: admin/admin-ui-setup.php:431
+msgid "Connection works. The API key is valid for this server."
+msgstr ""
+
+#: admin/admin-ui-setup.php:496
+msgid "Integrate nekorekten.com for WooCommerce sends order data to nekorekten.com. Edit the text below to match how you use it."
+msgstr ""
+
+#: admin/admin-ui-setup.php:497
+msgid "Suggested text:"
+msgstr ""
+
+#. translators: 1: link to nekorekten.com, 2: link to the nekorekten.com privacy policy
+#: admin/admin-ui-setup.php:500
+#, php-format
+msgid "To prevent fraud and refused deliveries, we check the email address and phone number of each order on %1$s, a public database of reports about incorrect customers. If an order is not completed in good faith (for example a refused parcel), we may publish a report on nekorekten.com with your name, phone, email and a description of what happened. See the %2$s."
+msgstr ""
+
+#: admin/admin-ui-setup.php:502
+msgid "nekorekten.com privacy policy"
+msgstr ""
+
+#: admin/basic-setup.php:34
+#: admin/reports-page.php:217
+msgid "Settings"
+msgstr ""
+
+#: admin/basic-setup.php:50
+msgid "Hire Me For A Project"
+msgstr ""
+
+#: admin/reports-page.php:25
+#: admin/reports-page.php:216
+#: admin/reports-page.php:256
+msgid "nekorekten.com customer checks"
+msgstr ""
+
+#: admin/reports-page.php:26
+msgid "nekorekten.com"
+msgstr ""
+
+#: admin/reports-page.php:221
+msgid "Every new order is checked on nekorekten.com by the billing email and phone. Here you can see which customers have reports and the reports you sent."
+msgstr ""
+
+#: admin/reports-page.php:227
+msgid "Orders are not checked yet, because no API key is set."
+msgstr ""
+
+#: admin/reports-page.php:228
+msgid "Add your API key"
+msgstr ""
+
+#: admin/reports-page.php:237
+msgid "Checked orders"
+msgstr ""
+
+#: admin/reports-page.php:242
+#: admin/reports-page.php:258
+msgid "Orders with reports"
+msgstr ""
+
+#: admin/reports-page.php:247
+#: admin/reports-page.php:423
+msgid "Put on hold automatically"
+msgstr ""
+
+#: admin/reports-page.php:252
+#: admin/reports-page.php:262
+msgid "Reports sent"
+msgstr ""
+
+#: admin/reports-page.php:319
+msgid "Orders whose customer has reports on nekorekten.com. Check them before you ship."
+msgstr ""
+
+#: admin/reports-page.php:322
+msgid "Open in the orders list"
+msgstr ""
+
+#: admin/reports-page.php:330
+msgid "Add your API key to start checking orders"
+msgstr ""
+
+#: admin/reports-page.php:331
+#: functions/do.php:75
+msgid "Open settings"
+msgstr ""
+
+#: admin/reports-page.php:334
+msgid "No orders checked yet"
+msgstr ""
+
+#: admin/reports-page.php:335
+msgid "New orders are checked automatically. Older orders are checked when you open them."
+msgstr ""
+
+#: admin/reports-page.php:338
+msgid "No customers with reports"
+msgstr ""
+
+#. translators: %s: number of checked orders
+#: admin/reports-page.php:342
+#, php-format
+msgid "%s order was checked and its customer has no reports on nekorekten.com."
+msgid_plural "%s orders were checked and none of the customers has reports on nekorekten.com."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/reports-page.php:355
+#: admin/reports-page.php:373
+#: admin/reports-page.php:475
+#: admin/reports-page.php:498
+msgid "Order"
+msgstr ""
+
+#: admin/reports-page.php:356
+#: admin/reports-page.php:380
+#: admin/reports-page.php:476
+#: admin/reports-page.php:502
+msgid "Customer"
+msgstr ""
+
+#: admin/reports-page.php:357
+#: admin/reports-page.php:389
+msgid "Reports found"
+msgstr ""
+
+#: admin/reports-page.php:358
+#: admin/reports-page.php:421
+msgid "What was done"
+msgstr ""
+
+#: admin/reports-page.php:359
+msgid "Actions"
+msgstr ""
+
+#. translators: %d: number of reports
+#: admin/reports-page.php:396
+#, php-format
+msgid "%d report by email"
+msgid_plural "%d reports by email"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of reports
+#: admin/reports-page.php:405
+#, php-format
+msgid "%d report by phone"
+msgid_plural "%d reports by phone"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/reports-page.php:410
+msgid "Has reports"
+msgstr ""
+
+#. translators: %s: time since the check, e.g. "5 mins"
+#: admin/reports-page.php:416
+#: functions/do.php:147
+#, php-format
+msgid "Checked %s ago"
+msgstr ""
+
+#: admin/reports-page.php:426
+msgid "You reported this customer"
+msgstr ""
+
+#: admin/reports-page.php:433
+msgid "View reports"
+msgstr ""
+
+#: admin/reports-page.php:458
+msgid "Reports sent from your orders. You can correct the text or delete a report you sent by mistake. Reports sent before version 2.0 or directly on nekorekten.com are not listed, because nekorekten.com does not offer a list of them."
+msgstr ""
+
+#: admin/reports-page.php:464
+msgid "No reports sent yet"
+msgstr ""
+
+#: admin/reports-page.php:465
+msgid "Open an order and use \"Report it\" in the nekorekten.com box to report a customer."
+msgstr ""
+
+#: admin/reports-page.php:474
+#: admin/reports-page.php:492
+msgid "Date"
+msgstr ""
+
+#: admin/reports-page.php:477
+#: admin/reports-page.php:513
+msgid "Report"
+msgstr ""
+
+#: admin/reports-page.php:478
+#: admin/reports-page.php:533
+msgid "Sent by"
+msgstr ""
+
+#: admin/reports-page.php:495
+#: functions/do.php:258
+msgid "edited"
+msgstr ""
+
+#. translators: %d: number of photos
+#: admin/reports-page.php:522
+#: functions/do.php:254
+#, php-format
+msgid "%d photo"
+msgid_plural "%d photos"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/reports-page.php:528
+#: functions/do.php:265
+msgid "Edit"
+msgstr ""
+
+#: functions/api.php:151
+msgid "The API key is missing, invalid or inactive. Check the key in the plugin settings."
+msgstr ""
+
+#: functions/api.php:154
+msgid "nekorekten.com refused the request from this server's IP address. Add the server IP address to the API key at nekorekten.com."
+msgstr ""
+
+#: functions/api.php:157
+msgid "The nekorekten.com request limit was reached (per minute or per day for your plan). Please try again later."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: functions/api.php:161
+#, php-format
+msgid "nekorekten.com returned an error (HTTP %d)."
+msgstr ""
+
+#: functions/api.php:208
+#: functions/api.php:414
+#: functions/api.php:550
+#: functions/do.php:762
+msgid "No API key is set. Add your nekorekten.com API key in the plugin settings."
+msgstr ""
+
+#. translators: %s: file name
+#: functions/api.php:507
+#, php-format
+msgid "The image %s could not be uploaded. It may be larger than the server allows."
+msgstr ""
+
+#. translators: 1: file name, 2: size limit like "25 MB"
+#: functions/api.php:512
+#, php-format
+msgid "The image %1$s is larger than %2$s."
+msgstr ""
+
+#. translators: %d: number of images
+#: functions/api.php:530
+#, php-format
+msgid "You can attach up to %d image."
+msgid_plural "You can attach up to %d images."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: file name
+#: functions/api.php:560
+#, php-format
+msgid "The image %s could not be read."
+msgstr ""
+
+#: functions/api.php:592
+msgid "nekorekten.com did not accept all images. Please try again."
+msgstr ""
+
+#: functions/do.php:48
+msgid "Signals from nekorekten.com"
+msgstr ""
+
+#: functions/do.php:74
+msgid "Add your nekorekten.com API key to check customers."
+msgstr ""
+
+#. translators: %d: number of reports
+#: functions/do.php:120
+#, php-format
+msgid "%d report found for this customer"
+msgid_plural "%d reports found for this customer"
+msgstr[0] ""
+msgstr[1] ""
+
+#: functions/do.php:124
+msgid "This order has no billing email or phone to check."
+msgstr ""
+
+#: functions/do.php:128
+msgid "No reports found for this customer"
+msgstr ""
+
+#: functions/do.php:132
+msgid "Could not check this customer"
+msgstr ""
+
+#: functions/do.php:155
+msgid "Check again"
+msgstr ""
+
+#: functions/do.php:159
+msgid "Report it"
+msgstr ""
+
+#: functions/do.php:167
+msgid "This order was put on hold automatically because of the reports. Change the status when you have checked it."
+msgstr ""
+
+#: functions/do.php:178
+#: functions/do.php:1040
+msgid "Results by email:"
+msgstr ""
+
+#: functions/do.php:179
+msgid "No results found for this email:"
+msgstr ""
+
+#: functions/do.php:180
+msgid "This order has no billing email."
+msgstr ""
+
+#: functions/do.php:185
+#: functions/do.php:1041
+msgid "Results by phone:"
+msgstr ""
+
+#: functions/do.php:186
+msgid "No results found for this phone:"
+msgstr ""
+
+#: functions/do.php:187
+msgid "This order has no billing phone."
+msgstr ""
+
+#. translators: %s: link to nekorekten.com
+#: functions/do.php:195
+#, php-format
+msgid "Data from %s. Some details are partly hidden by nekorekten.com."
+msgstr ""
+
+#: functions/do.php:219
+msgid "Reported from this shop"
+msgstr ""
+
+#: functions/do.php:285
+msgid "Edit report"
+msgstr ""
+
+#: functions/do.php:294
+#: functions/do.php:589
+msgid "Description"
+msgstr ""
+
+#: functions/do.php:301
+msgid "Save changes"
+msgstr ""
+
+#: functions/do.php:350
+msgid "Only the most recent reports are shown. See all of them on nekorekten.com."
+msgstr ""
+
+#: functions/do.php:445
+#: functions/do.php:447
+#: functions/do.php:582
+msgid "Facebook URL"
+msgstr ""
+
+#: functions/do.php:451
+#: functions/do.php:453
+#: functions/do.php:578
+msgid "Website URL"
+msgstr ""
+
+#: functions/do.php:473
+msgid "Views"
+msgstr ""
+
+#: functions/do.php:497
+msgid "Refused the parcel"
+msgstr ""
+
+#. translators: 1: order number, 2: order date, 3: order total
+#: functions/do.php:499
+#, php-format
+msgid "Refused the parcel at delivery. Order #%1$s from %2$s, total %3$s."
+msgstr ""
+
+#: functions/do.php:502
+msgid "Did not collect"
+msgstr ""
+
+#. translators: 1: order number, 2: order date, 3: order total
+#: functions/do.php:504
+#, php-format
+msgid "Did not collect the parcel from the courier office or locker. Order #%1$s from %2$s, total %3$s."
+msgstr ""
+
+#: functions/do.php:507
+msgid "False details"
+msgstr ""
+
+#. translators: 1: order number, 2: order date, 3: order total
+#: functions/do.php:509
+#, php-format
+msgid "Gave a false name, phone or address. Order #%1$s from %2$s, total %3$s."
+msgstr ""
+
+#: functions/do.php:512
+msgid "Did not pay"
+msgstr ""
+
+#. translators: 1: order number, 2: order date, 3: order total
+#: functions/do.php:514
+#, php-format
+msgid "Did not pay for the order. Order #%1$s from %2$s, total %3$s."
+msgstr ""
+
+#: functions/do.php:541
+msgid "Report as incorrect"
+msgstr ""
+
+#: functions/do.php:549
+msgid "The report is published on nekorekten.com under your account. Describe only facts about this order."
+msgstr ""
+
+#: functions/do.php:556
+msgid "First Name"
+msgstr ""
+
+#: functions/do.php:560
+msgid "Last Name"
+msgstr ""
+
+#: functions/do.php:567
+msgid "Phone"
+msgstr ""
+
+#: functions/do.php:571
+msgid "Email"
+msgstr ""
+
+#: functions/do.php:592
+msgid "Quick reasons"
+msgstr ""
+
+#: functions/do.php:598
+msgid "What happened? For example: the order was refused at delivery."
+msgstr ""
+
+#: functions/do.php:602
+msgid "Photos"
+msgstr ""
+
+#: functions/do.php:606
+msgid "Add photos"
+msgstr ""
+
+#: functions/do.php:607
+msgid "or drop them here"
+msgstr ""
+
+#. translators: 1: number of images, 2: size like "25 MB"
+#: functions/do.php:613
+#, php-format
+msgid "JPG, PNG or WebP. Up to %1$d images, %2$s each. For example a returned parcel or a chat."
+msgstr ""
+
+#: functions/do.php:626
+msgid "Send report"
+msgstr ""
+
+#: functions/do.php:649
+msgid "Order not found."
+msgstr ""
+
+#: functions/do.php:725
+msgid "Put on hold automatically: the customer has reports on nekorekten.com. Check the order before shipping."
+msgstr ""
+
+#: functions/do.php:754
+msgid "Your session has expired. Please reload the page and try again."
+msgstr ""
+
+#: functions/do.php:787
+#: functions/do.php:891
+msgid "Please add a description."
+msgstr ""
+
+#. translators: %s: user display name
+#: functions/do.php:846
+#, php-format
+msgid "Customer reported to nekorekten.com by %s."
+msgstr ""
+
+#: functions/do.php:853
+msgid "The report was sent successfully."
+msgstr ""
+
+#: functions/do.php:874
+msgid "Report not found."
+msgstr ""
+
+#: functions/do.php:907
+msgid "The report was updated."
+msgstr ""
+
+#. translators: %s: user display name
+#: functions/do.php:936
+#, php-format
+msgid "Report on nekorekten.com deleted by %s."
+msgstr ""
+
+#: functions/do.php:941
+msgid "The report was deleted."
+msgstr ""
+
+#: functions/do.php:963
+#: functions/do.php:968
+msgid "Correct Customer status"
+msgstr ""
+
+#: functions/do.php:998
+msgid "Reports found on nekorekten.com"
+msgstr ""
+
+#: functions/do.php:1001
+msgid "No reports on nekorekten.com"
+msgstr ""
+
+#: functions/do.php:1004
+msgid "Not checked yet. Open the order to check it."
+msgstr ""
+
+#: functions/do.php:1046
+#: functions/do.php:1064
+msgid "Information from nekorekten.com"
+msgstr ""
+
+#: functions/do.php:1059
+#: functions/do.php:1082
+msgid "See more"
+msgstr ""
+
+#: functions/do.php:1140
+msgid "All customers (nekorekten.com)"
+msgstr ""
+
+#: functions/do.php:1141
+msgid "With reports"
+msgstr ""
+
+#: functions/do.php:1142
+msgid "Without reports"
+msgstr ""
+
+#: functions/do.php:1143
+msgid "Not checked"
+msgstr ""
+
+#: functions/do.php:1146
+msgid "Filter by nekorekten.com status"
+msgstr ""
+
+#: integrate-nekorekten-wc.php:67
+msgid "Integrate nekorekten.com for WooCommerce requires WooCommerce to be installed and activated. Please activate WooCommerce and try again."
+msgstr ""

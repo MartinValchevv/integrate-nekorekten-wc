@@ -19,3 +19,27 @@ if ( ! defined( 'WP_UNINSTALL_PLUGIN' ) ) die;
  */
 delete_option( 'abl_inwc_version' );
 delete_option( 'inwc_settings_group' );
+/**
+ * Delete cached nekorekten.com searches
+ *
+ * @since 2.0
+ */
+global $wpdb;
+// phpcs:ignore WordPress.DB.DirectDatabaseQuery
+$wpdb->query(
+    $wpdb->prepare(
+        "DELETE FROM {$wpdb->options} WHERE option_name LIKE %s OR option_name LIKE %s",
+        $wpdb->esc_like( '_transient_inwc_lookup_' ) . '%',
+        $wpdb->esc_like( '_transient_timeout_inwc_lookup_' ) . '%'
+    )
+);
+
+/**
+ * Remove pending background checks
+ *
+ * @since 2.0
+ */
+if ( function_exists( 'as_unschedule_all_actions' ) ) {
+    as_unschedule_all_actions( 'inwc_check_order_async' );
+}
+delete_option( 'inwc_max_report_images' );

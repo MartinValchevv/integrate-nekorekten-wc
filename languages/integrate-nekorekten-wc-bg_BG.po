@@ -1,0 +1,623 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Integrate nekorekten.com for WooCommerce 2.0\n"
+"PO-Revision-Date: 2026-12-17 10:00+0200\n"
+"Language-Team: Bulgarian\n"
+"Language: bg_BG\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: integrate-nekorekten-wc\n"
+
+msgid "Integrate nekorekten.com for WooCommerce"
+msgstr "Integrate nekorekten.com for WooCommerce"
+
+msgid "https://wordpress.org/plugins/integrate-nekorekten-wc/"
+msgstr "https://bg.wordpress.org/plugins/integrate-nekorekten-wc/"
+
+msgid "Integrate nekorekten.com for WooCommerce is a plugin that helps to check your customers - whether there are negative reviews about them in the nekorekten.com system, as well as you can report incorrect customers. Everything is done to facilitate the check in the order, also there is an option to receive directly in the email about a new order, if there are negative reviews."
+msgstr "Integrate nekorekten.com for WooCommerce е разширение, което ви помага да проверявате клиентите си – дали има сигнали за тях в системата на nekorekten.com, както и да подавате сигнали за некоректни клиенти. Проверката се вижда направо в поръчката, а при желание сигналите се добавят и в имейла за нова поръчка."
+
+msgid "Martin Valchev"
+msgstr "Мартин Вълчев"
+
+msgid "https://linktr.ee/martinvalchev"
+msgstr "https://linktr.ee/martinvalchev"
+
+msgid "This field is required"
+msgstr "Полето е задължително"
+
+msgid "Oops.."
+msgstr "Нещо не е наред"
+
+msgid "Must contain a valid Facebook URL"
+msgstr "Въведете валиден Facebook адрес"
+
+msgid "Must contain a valid url (https:// or http://)"
+msgstr "Въведете валиден адрес (с https:// или http://)"
+
+msgid "Please enter a valid phone number"
+msgstr "Въведете валиден телефонен номер"
+
+msgid "Enter at least a phone, email, website or Facebook URL."
+msgstr "Въведете поне телефон, имейл, сайт или Facebook адрес."
+
+msgid "Copied!"
+msgstr "Копирано!"
+
+msgid "Could not copy, please select and copy the address manually."
+msgstr "Копирането не успя. Маркирайте адреса и го копирайте ръчно."
+
+msgid "Sending…"
+msgstr "Изпращане…"
+
+msgid "Testing…"
+msgstr "Проверка…"
+
+msgid "The request failed. Please check your connection and try again."
+msgstr "Заявката не успя. Проверете връзката си и опитайте отново."
+
+msgid "Show"
+msgstr "Покажи"
+
+msgid "Hide"
+msgstr "Скрий"
+
+msgid "Saving…"
+msgstr "Запазване…"
+
+msgid "Delete this report from nekorekten.com? This cannot be undone."
+msgstr "Да се изтрие ли този сигнал от nekorekten.com? Това действие е необратимо."
+
+msgid "Delete"
+msgstr "Изтриване"
+
+msgid "Cancel"
+msgstr "Отказ"
+
+msgid "Remove photo"
+msgstr "Премахване на снимката"
+
+msgid "Report photos"
+msgstr "Снимки към сигнала"
+
+msgid "Close"
+msgstr "Затвори"
+
+msgid "Previous photo"
+msgstr "Предишна снимка"
+
+msgid "Next photo"
+msgstr "Следваща снимка"
+
+msgid "Photo %1$d of %2$d"
+msgstr "Снимка %1$d от %2$d"
+
+msgid "You can attach up to %d images."
+msgstr "Можете да прикачите до %d снимки."
+
+msgid "%s is too large."
+msgstr "%s е твърде голям файл."
+
+msgid "%s is not a JPG, PNG or WebP image."
+msgstr "%s не е изображение във формат JPG, PNG или WebP."
+
+msgid "Nonce verification failed."
+msgstr "Проверката за сигурност не успя. Презаредете страницата и опитайте отново."
+
+msgid "You are not allowed to change these settings."
+msgstr "Нямате права да променяте тези настройки."
+
+msgid "Integrate nekorekten.com"
+msgstr "Интеграция с nekorekten.com"
+
+msgid "Integrate nekorekten.com for WooCommerce Settings"
+msgstr "Настройки на Integrate nekorekten.com for WooCommerce"
+
+msgid "Checks the billing email and phone of every new order against the reports on nekorekten.com, shows the results on the order screen and lets you report incorrect customers."
+msgstr "Проверява имейла и телефона за фактуриране на всяка нова поръчка в сигналите на nekorekten.com, показва резултата в поръчката и ви позволява да подавате сигнали за некоректни клиенти."
+
+msgid "See checked orders and reports"
+msgstr "Вижте проверените поръчки и сигналите"
+
+msgid "Almost there: add your API key."
+msgstr "Почти сте готови: добавете своя API ключ."
+
+msgid "Create an API key in your %s."
+msgstr "Създайте API ключ във вашия %s."
+
+msgid "nekorekten.com profile"
+msgstr "профил в nekorekten.com"
+
+msgid "Allow this server's IP address for the key (shown below)."
+msgstr "Разрешете IP адреса на този сървър за ключа (показан е по-долу)."
+
+msgid "Paste the key below, test the connection and save."
+msgstr "Поставете ключа по-долу, проверете връзката и запазете."
+
+msgid "Turn on nekorekten.com"
+msgstr "Включване на nekorekten.com"
+
+msgid "Check customers on nekorekten.com"
+msgstr "Проверка на клиентите в nekorekten.com"
+
+msgid "When off, no requests are sent to nekorekten.com and nothing is shown in orders or emails."
+msgstr "Когато е изключено, към nekorekten.com не се изпращат заявки и нищо не се показва в поръчките и имейлите."
+
+msgid "API Key"
+msgstr "API ключ"
+
+msgid "Test connection"
+msgstr "Проверка на връзката"
+
+msgid "Create or manage your key at %1$s. See the %2$s for limits."
+msgstr "Създайте или управлявайте ключа си в %1$s. Ограниченията са описани в %2$s."
+
+msgid "API documentation"
+msgstr "документацията на API"
+
+msgid "Server IPv4 Address:"
+msgstr "IPv4 адрес на сървъра:"
+
+msgid "Copy"
+msgstr "Копирай"
+
+msgid "( use for API key configuration at nekorekten.com )"
+msgstr "(въведете го при настройката на API ключа в nekorekten.com)"
+
+msgid "This looks like a local or private address. nekorekten.com sees your public IP address, so use that one for the API key. You can check your public ip address"
+msgstr "Това изглежда като локален или вътрешен адрес. nekorekten.com вижда публичния ви IP адрес, затова въведете него при API ключа. Можете да проверите публичния си IP адрес"
+
+msgid "here"
+msgstr "тук"
+
+msgid "If the connection test says the IP address is not allowed, your host may send requests from a different address. Ask your host for the outgoing IP address."
+msgstr "Ако проверката на връзката покаже, че IP адресът не е разрешен, хостингът ви може да изпраща заявките от друг адрес. Попитайте хостинга за изходящия IP адрес."
+
+msgid "Orders list"
+msgstr "Списък с поръчки"
+
+msgid "Show the \"Correct Customer Status\" column"
+msgstr "Показване на колоната „Статус на клиента“"
+
+msgid "A thumbs up or down next to each order. Orders placed before the plugin was set up show a dash until you open them."
+msgstr "Палец нагоре или надолу до всяка поръчка. Поръчките отпреди настройката на разширението показват тире, докато не ги отворите."
+
+msgid "New order email"
+msgstr "Имейл за нова поръчка"
+
+msgid "Show if there are incorrect alerts in the email for a new admin order"
+msgstr "Показване на сигналите в имейла за нова поръчка до администратора"
+
+msgid "The reports are added to the \"New order\" email sent to the shop, only when some are found. Customers never see them."
+msgstr "Сигналите се добавят в имейла „Нова поръчка“ към магазина само когато има намерени. Клиентите никога не ги виждат."
+
+msgid "Hold risky orders"
+msgstr "Задържане на рискови поръчки"
+
+msgid "Off"
+msgstr "Изключено"
+
+msgid "Cash on delivery orders only"
+msgstr "Само поръчки с наложен платеж"
+
+msgid "All orders"
+msgstr "Всички поръчки"
+
+msgid "When the customer has reports, a \"Processing\" order is changed to \"On hold\" with a note, so it is not shipped by mistake. It happens once per order: if you change the status back, it stays."
+msgstr "Когато за клиента има сигнали, поръчка със статус „Обработка“ се сменя на „Задържана“ с бележка, за да не бъде изпратена по погрешка. Това става веднъж за поръчка: ако върнете статуса, той остава."
+
+msgid "Rate the plugin"
+msgstr "Оценете разширението"
+
+msgid "Donate"
+msgstr "Дарение"
+
+msgid "Get support"
+msgstr "Помощ и поддръжка"
+
+msgid "Translate the plugin"
+msgstr "Преведете разширението"
+
+msgid "Version %s"
+msgstr "Версия %s"
+
+msgid "Do you like the plugin? A rating or a donation helps keep it free and up to date. Thank you!"
+msgstr "Харесва ли ви разширението? Оценка или дарение помагат то да остане безплатно и актуално. Благодаря!"
+
+msgid "You are not allowed to do this."
+msgstr "Нямате права за това действие."
+
+msgid "Enter an API key first."
+msgstr "Първо въведете API ключ."
+
+msgid "Could not connect to nekorekten.com: %s"
+msgstr "Неуспешна връзка с nekorekten.com: %s"
+
+msgid "Plan: %s"
+msgstr "План: %s"
+
+msgid "Searches today: %1$d of %2$d (each order uses up to 2)"
+msgstr "Търсения днес: %1$d от %2$d (всяка поръчка използва до 2)"
+
+msgid "Searches used: %1$d of %2$d (each order uses up to 2)"
+msgstr "Използвани търсения: %1$d от %2$d (всяка поръчка използва до 2)"
+
+msgid "Requests per minute: %d"
+msgstr "Заявки в минута: %d"
+
+msgid "Connection works. The API key is valid for this server."
+msgstr "Връзката работи. API ключът е валиден за този сървър."
+
+msgid "Integrate nekorekten.com for WooCommerce sends order data to nekorekten.com. Edit the text below to match how you use it."
+msgstr "Integrate nekorekten.com for WooCommerce изпраща данни от поръчките към nekorekten.com. Редактирайте текста по-долу според това как използвате разширението."
+
+msgid "Suggested text:"
+msgstr "Предложен текст:"
+
+msgid "To prevent fraud and refused deliveries, we check the email address and phone number of each order on %1$s, a public database of reports about incorrect customers. If an order is not completed in good faith (for example a refused parcel), we may publish a report on nekorekten.com with your name, phone, email and a description of what happened. See the %2$s."
+msgstr "За да предотвратим измами и отказани пратки, проверяваме имейл адреса и телефонния номер от всяка поръчка в %1$s – публична база данни със сигнали за некоректни клиенти. Ако поръчка не бъде изпълнена добросъвестно (например отказана пратка), може да публикуваме сигнал в nekorekten.com с вашето име, телефон, имейл и описание на случилото се. Вижте %2$s."
+
+msgid "nekorekten.com privacy policy"
+msgstr "политиката за поверителност на nekorekten.com"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Hire Me For A Project"
+msgstr "Наемете ме за проект"
+
+msgid "nekorekten.com customer checks"
+msgstr "Проверки на клиенти в nekorekten.com"
+
+msgid "nekorekten.com"
+msgstr "nekorekten.com"
+
+msgid "Every new order is checked on nekorekten.com by the billing email and phone. Here you can see which customers have reports and the reports you sent."
+msgstr "Всяка нова поръчка се проверява в nekorekten.com по имейла и телефона за фактуриране. Тук виждате кои клиенти имат сигнали и сигналите, които сте подали."
+
+msgid "Orders are not checked yet, because no API key is set."
+msgstr "Поръчките още не се проверяват, защото няма въведен API ключ."
+
+msgid "Add your API key"
+msgstr "Добавете API ключ"
+
+msgid "Checked orders"
+msgstr "Проверени поръчки"
+
+msgid "Orders with reports"
+msgstr "Поръчки със сигнали"
+
+msgid "Put on hold automatically"
+msgstr "Задържани автоматично"
+
+msgid "Reports sent"
+msgstr "Изпратени сигнали"
+
+msgid "Orders whose customer has reports on nekorekten.com. Check them before you ship."
+msgstr "Поръчки, за чиито клиенти има сигнали в nekorekten.com. Проверете ги, преди да ги изпратите."
+
+msgid "Open in the orders list"
+msgstr "Отвори в списъка с поръчки"
+
+msgid "Add your API key to start checking orders"
+msgstr "Добавете API ключ, за да започне проверката на поръчките"
+
+msgid "Open settings"
+msgstr "Към настройките"
+
+msgid "No orders checked yet"
+msgstr "Все още няма проверени поръчки"
+
+msgid "New orders are checked automatically. Older orders are checked when you open them."
+msgstr "Новите поръчки се проверяват автоматично. По-старите се проверяват, когато ги отворите."
+
+msgid "No customers with reports"
+msgstr "Няма клиенти със сигнали"
+
+msgid "%s order was checked and its customer has no reports on nekorekten.com."
+msgid_plural "%s orders were checked and none of the customers has reports on nekorekten.com."
+msgstr[0] "Проверена е %s поръчка и за клиента няма сигнали в nekorekten.com."
+msgstr[1] "Проверени са %s поръчки и за нито един от клиентите няма сигнали в nekorekten.com."
+
+msgid "Order"
+msgstr "Поръчка"
+
+msgid "Customer"
+msgstr "Клиент"
+
+msgid "Reports found"
+msgstr "Открити сигнали"
+
+msgid "What was done"
+msgstr "Предприето"
+
+msgid "Actions"
+msgstr "Действия"
+
+msgid "%d report by email"
+msgid_plural "%d reports by email"
+msgstr[0] "%d сигнал по имейл"
+msgstr[1] "%d сигнала по имейл"
+
+msgid "%d report by phone"
+msgid_plural "%d reports by phone"
+msgstr[0] "%d сигнал по телефон"
+msgstr[1] "%d сигнала по телефон"
+
+msgid "Has reports"
+msgstr "Има сигнали"
+
+msgid "Checked %s ago"
+msgstr "Проверено преди %s"
+
+msgid "You reported this customer"
+msgstr "Подали сте сигнал"
+
+msgid "View reports"
+msgstr "Виж сигналите"
+
+msgid "Reports sent from your orders. You can correct the text or delete a report you sent by mistake. Reports sent before version 2.0 or directly on nekorekten.com are not listed, because nekorekten.com does not offer a list of them."
+msgstr "Сигнали, изпратени от вашите поръчки. Можете да поправите текста или да изтриете сигнал, изпратен по погрешка. Сигналите, изпратени преди версия 2.0 или директно от nekorekten.com, не са в списъка, защото nekorekten.com не предоставя списък с тях."
+
+msgid "No reports sent yet"
+msgstr "Все още няма изпратени сигнали"
+
+msgid "Open an order and use \"Report it\" in the nekorekten.com box to report a customer."
+msgstr "Отворете поръчка и натиснете „Подай сигнал“ в панела на nekorekten.com, за да подадете сигнал за клиент."
+
+msgid "Date"
+msgstr "Дата"
+
+msgid "Report"
+msgstr "Сигнал"
+
+msgid "Sent by"
+msgstr "Изпратен от"
+
+msgid "edited"
+msgstr "редактиран"
+
+msgid "%d photo"
+msgid_plural "%d photos"
+msgstr[0] "%d снимка"
+msgstr[1] "%d снимки"
+
+msgid "Edit"
+msgstr "Редактиране"
+
+msgid "The API key is missing, invalid or inactive. Check the key in the plugin settings."
+msgstr "API ключът липсва, е невалиден или неактивен. Проверете ключа в настройките на разширението."
+
+msgid "nekorekten.com refused the request from this server's IP address. Add the server IP address to the API key at nekorekten.com."
+msgstr "nekorekten.com отказа заявката от IP адреса на този сървър. Добавете IP адреса на сървъра към API ключа в nekorekten.com."
+
+msgid "The nekorekten.com request limit was reached (per minute or per day for your plan). Please try again later."
+msgstr "Достигнат е лимитът на заявки към nekorekten.com (на минута или на ден според плана ви). Опитайте отново по-късно."
+
+msgid "nekorekten.com returned an error (HTTP %d)."
+msgstr "nekorekten.com върна грешка (HTTP %d)."
+
+msgid "No API key is set. Add your nekorekten.com API key in the plugin settings."
+msgstr "Няма въведен API ключ. Добавете API ключа си от nekorekten.com в настройките на разширението."
+
+msgid "The image %s could not be uploaded. It may be larger than the server allows."
+msgstr "Снимката %s не можа да се качи. Възможно е да е по-голяма от позволеното от сървъра."
+
+msgid "The image %1$s is larger than %2$s."
+msgstr "Снимката %1$s е по-голяма от %2$s."
+
+msgid "You can attach up to %d image."
+msgid_plural "You can attach up to %d images."
+msgstr[0] "Можете да прикачите до %d снимка."
+msgstr[1] "Можете да прикачите до %d снимки."
+
+msgid "The image %s could not be read."
+msgstr "Снимката %s не можа да се прочете."
+
+msgid "nekorekten.com did not accept all images. Please try again."
+msgstr "nekorekten.com не прие всички снимки. Опитайте отново."
+
+msgid "Signals from nekorekten.com"
+msgstr "Сигнали от nekorekten.com"
+
+msgid "Add your nekorekten.com API key to check customers."
+msgstr "Добавете API ключа си от nekorekten.com, за да проверявате клиентите."
+
+msgid "%d report found for this customer"
+msgid_plural "%d reports found for this customer"
+msgstr[0] "Открит е %d сигнал за този клиент"
+msgstr[1] "Открити са %d сигнала за този клиент"
+
+msgid "This order has no billing email or phone to check."
+msgstr "Поръчката няма имейл или телефон за фактуриране, които да се проверят."
+
+msgid "No reports found for this customer"
+msgstr "Няма сигнали за този клиент"
+
+msgid "Could not check this customer"
+msgstr "Клиентът не можа да бъде проверен"
+
+msgid "Check again"
+msgstr "Провери отново"
+
+msgid "Report it"
+msgstr "Подай сигнал"
+
+msgid "This order was put on hold automatically because of the reports. Change the status when you have checked it."
+msgstr "Поръчката е задържана автоматично заради сигналите. Сменете статуса, след като я проверите."
+
+msgid "Results by email:"
+msgstr "Резултати по имейл:"
+
+msgid "No results found for this email:"
+msgstr "Няма резултати за този имейл:"
+
+msgid "This order has no billing email."
+msgstr "Поръчката няма имейл за фактуриране."
+
+msgid "Results by phone:"
+msgstr "Резултати по телефон:"
+
+msgid "No results found for this phone:"
+msgstr "Няма резултати за този телефон:"
+
+msgid "This order has no billing phone."
+msgstr "Поръчката няма телефон за фактуриране."
+
+msgid "Data from %s. Some details are partly hidden by nekorekten.com."
+msgstr "Данни от %s. Част от данните са скрити частично от nekorekten.com."
+
+msgid "Reported from this shop"
+msgstr "Сигнали от този магазин"
+
+msgid "Edit report"
+msgstr "Редактиране на сигнала"
+
+msgid "Description"
+msgstr "Описание"
+
+msgid "Save changes"
+msgstr "Запази промените"
+
+msgid "Only the most recent reports are shown. See all of them on nekorekten.com."
+msgstr "Показани са само най-новите сигнали. Вижте всички в nekorekten.com."
+
+msgid "Facebook URL"
+msgstr "Facebook адрес"
+
+msgid "Website URL"
+msgstr "Адрес на сайт"
+
+msgid "Views"
+msgstr "Прегледи"
+
+msgid "Refused the parcel"
+msgstr "Отказа пратката"
+
+msgid "Refused the parcel at delivery. Order #%1$s from %2$s, total %3$s."
+msgstr "Отказа пратката при доставка. Поръчка №%1$s от %2$s на стойност %3$s."
+
+msgid "Did not collect"
+msgstr "Не я потърси"
+
+msgid "Did not collect the parcel from the courier office or locker. Order #%1$s from %2$s, total %3$s."
+msgstr "Не потърси пратката от офиса на куриера или автомата. Поръчка №%1$s от %2$s на стойност %3$s."
+
+msgid "False details"
+msgstr "Фалшиви данни"
+
+msgid "Gave a false name, phone or address. Order #%1$s from %2$s, total %3$s."
+msgstr "Даде фалшиво име, телефон или адрес. Поръчка №%1$s от %2$s на стойност %3$s."
+
+msgid "Did not pay"
+msgstr "Не плати"
+
+msgid "Did not pay for the order. Order #%1$s from %2$s, total %3$s."
+msgstr "Не плати поръчката. Поръчка №%1$s от %2$s на стойност %3$s."
+
+msgid "Report as incorrect"
+msgstr "Сигнал за некоректен клиент"
+
+msgid "The report is published on nekorekten.com under your account. Describe only facts about this order."
+msgstr "Сигналът се публикува в nekorekten.com от вашия профил. Опишете само факти за тази поръчка."
+
+msgid "First Name"
+msgstr "Име"
+
+msgid "Last Name"
+msgstr "Фамилия"
+
+msgid "Phone"
+msgstr "Телефон"
+
+msgid "Email"
+msgstr "Имейл"
+
+msgid "Quick reasons"
+msgstr "Бързи причини"
+
+msgid "What happened? For example: the order was refused at delivery."
+msgstr "Какво се случи? Например: пратката беше отказана при доставка."
+
+msgid "Photos"
+msgstr "Снимки"
+
+msgid "Add photos"
+msgstr "Добавете снимки"
+
+msgid "or drop them here"
+msgstr "или ги пуснете тук"
+
+msgid "JPG, PNG or WebP. Up to %1$d images, %2$s each. For example a returned parcel or a chat."
+msgstr "JPG, PNG или WebP. До %1$d снимки, до %2$s всяка. Например върната пратка или разговор."
+
+msgid "Send report"
+msgstr "Изпрати сигнала"
+
+msgid "Order not found."
+msgstr "Поръчката не е намерена."
+
+msgid "Put on hold automatically: the customer has reports on nekorekten.com. Check the order before shipping."
+msgstr "Задържана автоматично: за клиента има сигнали в nekorekten.com. Проверете поръчката преди изпращане."
+
+msgid "Your session has expired. Please reload the page and try again."
+msgstr "Сесията ви е изтекла. Презаредете страницата и опитайте отново."
+
+msgid "Please add a description."
+msgstr "Добавете описание."
+
+msgid "Customer reported to nekorekten.com by %s."
+msgstr "%s подаде сигнал за клиента в nekorekten.com."
+
+msgid "The report was sent successfully."
+msgstr "Сигналът е изпратен успешно."
+
+msgid "Report not found."
+msgstr "Сигналът не е намерен."
+
+msgid "The report was updated."
+msgstr "Сигналът е обновен."
+
+msgid "Report on nekorekten.com deleted by %s."
+msgstr "%s изтри сигнала в nekorekten.com."
+
+msgid "The report was deleted."
+msgstr "Сигналът е изтрит."
+
+msgid "Correct Customer status"
+msgstr "Статус на клиента"
+
+msgid "Reports found on nekorekten.com"
+msgstr "Има сигнали в nekorekten.com"
+
+msgid "No reports on nekorekten.com"
+msgstr "Няма сигнали в nekorekten.com"
+
+msgid "Not checked yet. Open the order to check it."
+msgstr "Още не е проверена. Отворете поръчката, за да я проверите."
+
+msgid "Information from nekorekten.com"
+msgstr "Информация от nekorekten.com"
+
+msgid "See more"
+msgstr "Вижте повече"
+
+msgid "All customers (nekorekten.com)"
+msgstr "Всички клиенти (nekorekten.com)"
+
+msgid "With reports"
+msgstr "Със сигнали"
+
+msgid "Without reports"
+msgstr "Без сигнали"
+
+msgid "Not checked"
+msgstr "Непроверени"
+
+msgid "Filter by nekorekten.com status"
+msgstr "Филтриране по статус в nekorekten.com"
+
+msgid "Integrate nekorekten.com for WooCommerce requires WooCommerce to be installed and activated. Please activate WooCommerce and try again."
+msgstr "Integrate nekorekten.com for WooCommerce изисква инсталиран и активиран WooCommerce. Активирайте WooCommerce и опитайте отново."
